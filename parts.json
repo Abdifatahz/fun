@@ -1,0 +1,179 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "partnumber": "SKF-6205-2RSH",
+    "description": "Deep Groove Ball Bearing, Single Row, Sealed",
+    "vendor": "SKF",
+    "supplier": "SKF Group",
+    "category": "Bearings",
+    "matchScore": 98,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/d73cd04b-69cc-4434-a9b0-cdd3e2d9dded/thumbnails/large.jpg",
+    "availableFormats": [
+      "STEP",
+      "SOLIDWORKS",
+      "Inventor",
+      "DXF",
+      "IGES",
+      "3D PDF"
+    ],
+    "inPDM": true,
+    "specifications": {
+      "Bore Diameter": "25 mm",
+      "Outside Diameter": "52 mm",
+      "Width": "15 mm",
+      "Dynamic Load Rating": "14 kN",
+      "Static Load Rating": "7.8 kN",
+      "Reference Speed": "16000 rpm"
+    },
+    "vendorUrl":
+      "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings"
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "partnumber": "FESTO-DSBC-32-100-PPVA-N3",
+    "description": "ISO Cylinder, Double Acting, Magnetic Piston",
+    "vendor": "Festo",
+    "supplier": "Festo SE & Co. KG",
+    "category": "Pneumatics",
+    "matchScore": 95,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/76bca189-84bb-44a3-935c-c54e7864cc9f/thumbnails/large.jpg",
+    "availableFormats": ["STEP", "SOLIDWORKS", "Inventor", "CATIA", "NX"],
+    "inPDM": false,
+    "specifications": {
+      "Bore": "32 mm",
+      "Stroke": "100 mm",
+      "Operating Pressure": "0.4 - 12 bar",
+      "Cushioning": "Adjustable",
+      "Position Sensing": "For proximity sensor"
+    },
+    "vendorUrl": "https://www.festo.com/cat/en/products"
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "partnumber": "THK-HSR25A1SS",
+    "description": "Linear Guide Rail, Standard Carriage, Single Block",
+    "vendor": "THK",
+    "supplier": "THK Co., Ltd.",
+    "category": "Linear Motion",
+    "matchScore": 92,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/413d5dd8-0d10-48a6-8886-b853db9cb729/thumbnails/large.jpg",
+    "availableFormats": ["STEP", "SOLIDWORKS", "DXF", "DWG"],
+    "inPDM": true,
+    "specifications": {
+      "Rail Width": "23 mm",
+      "Rail Height": "22 mm",
+      "Block Height": "36 mm",
+      "Dynamic Load Rating": "24.5 kN",
+      "Static Load Rating": "37.3 kN"
+    },
+    "vendorUrl": "https://www.thk.com/products/linear-guides"
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-def0-234567890123",
+    "partnumber": "MISUMI-SHCB5-25-P5-LC50",
+    "description": "Timing Belt Pulley, S5M Type, 25 Teeth",
+    "vendor": "MISUMI",
+    "supplier": "MISUMI Group Inc.",
+    "category": "Power Transmission",
+    "matchScore": 88,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/5436dfc6-8ad6-4c95-8007-e14ee8797206/thumbnails/large.jpg",
+    "availableFormats": ["STEP", "SOLIDWORKS", "Inventor", "DXF"],
+    "inPDM": false,
+    "specifications": {
+      "Belt Type": "S5M",
+      "Number of Teeth": "25",
+      "Pitch Circle Dia.": "39.79 mm",
+      "Bore Diameter": "5 mm",
+      "Hub Width": "50 mm"
+    },
+    "vendorUrl": "https://www.misumi-ec.com/vona2/mech_parts"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+    "partnumber": "PHOENIX-1711468",
+    "description": "Terminal Block, Push-in, 2.5mm², 24A",
+    "vendor": "Phoenix Contact",
+    "supplier": "Phoenix Contact GmbH",
+    "category": "Electrical",
+    "matchScore": 85,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/c0b398b9-4f30-4b53-b2e7-f5473e24c463/thumbnails/large.jpg",
+    "availableFormats": ["STEP", "DXF", "EPLAN"],
+    "inPDM": true,
+    "specifications": {
+      "Connection Method": "Push-in",
+      "Cross Section": "0.14 - 2.5 mm²",
+      "Current Rating": "24 A",
+      "Voltage Rating": "500 V",
+      "Color": "Grey"
+    },
+    "vendorUrl": "https://www.phoenixcontact.com/en-us/products"
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-f012-456789012345",
+    "partnumber": "SIEMENS-6ES7312-1AE14-0AB0",
+    "description": "SIMATIC S7-300 CPU 312 Central Processing Unit",
+    "vendor": "Siemens",
+    "supplier": "Siemens AG",
+    "category": "Automation",
+    "matchScore": 82,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/76bca189-84bb-44a3-935c-c54e7864cc9f/thumbnails/large.jpg",
+    "availableFormats": ["STEP", "SOLIDWORKS", "3D PDF"],
+    "inPDM": false,
+    "specifications": {
+      "Memory": "32 KB",
+      "Digital I/O": "Up to 1024",
+      "Analog I/O": "Up to 256",
+      "Communication": "MPI",
+      "Power Supply": "24V DC"
+    },
+    "vendorUrl": "https://www.siemens.com/products"
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-0123-567890123456",
+    "partnumber": "BOSCH-REXROTH-R900561274",
+    "description": "Directional Spool Valve, 4/3, Solenoid Operated",
+    "vendor": "Bosch Rexroth",
+    "supplier": "Bosch Rexroth AG",
+    "category": "Hydraulics",
+    "matchScore": 79,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/413d5dd8-0d10-48a6-8886-b853db9cb729/thumbnails/large.jpg",
+    "availableFormats": ["STEP", "SOLIDWORKS", "Inventor", "CATIA"],
+    "inPDM": true,
+    "specifications": {
+      "Size": "NG6",
+      "Max Flow": "60 L/min",
+      "Max Pressure": "315 bar",
+      "Actuation": "24V DC Solenoid",
+      "Center Position": "Closed"
+    },
+    "vendorUrl": "https://www.boschrexroth.com/products"
+  },
+  {
+    "id": "b8c9d0e1-f2a3-4567-1234-678901234567",
+    "partnumber": "NORELEM-03320-12",
+    "description": "Index Plunger with Rest Position, M12",
+    "vendor": "norelem",
+    "supplier": "norelem Normelemente KG",
+    "category": "Standard Parts",
+    "matchScore": 75,
+    "thumbnailurl":
+      "https://res-dev.cdn.officeppe.net/m365content/publish/d73cd04b-69cc-4434-a9b0-cdd3e2d9dded/thumbnails/large.jpg",
+    "availableFormats": ["STEP", "SOLIDWORKS", "DXF"],
+    "inPDM": false,
+    "specifications": {
+      "Thread": "M12 x 1.5",
+      "Pin Diameter": "6 mm",
+      "Stroke": "6 mm",
+      "Material": "Steel, zinc plated",
+      "Operating Temperature": "-20 to +80°C"
+    },
+    "vendorUrl": "https://www.norelem.com/products"
+  }
+]
